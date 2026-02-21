@@ -1,0 +1,10 @@
+export const APP_NAME = "Emerald Flowers";
+export const PHONE = "+40 792 772 257";
+export const EMAIL = "contact@emeraldflowers.ro";
+export const ADDRESS = "Ferma 16, Strada Cetății, 407280 Florești, Cluj";
+export const SCHEDULE_WEEKDAY = "Luni - Vineri: 08:00 - 19:00";
+export const SCHEDULE_WEEKEND = "Sâmbătă: 09:00 - 17:00";
+export const GOOGLE_MAPS_URL = "https://www.google.com/maps/place/Emerald+Flowers/@46.7363864,23.4899028,17z";
+export const GOOGLE_MAPS_EMBED = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2738.5!2d23.4873279!3d46.7363864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x474911cf4ea037ff%3A0xefea3051e7f9b7c0!2sEmerald%20Flowers!5e0!3m2!1sen!2sro!4v1";
+export const RATING = "4.9";
+export const REVIEW_COUNT = "63";
